@@ -1,0 +1,155 @@
+/* ============================================================
+   Features Page — PDFtool
+   ============================================================ */
+
+.features-page {
+  padding: calc(var(--navbar-height) + 4rem) 2rem 6rem;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.features-header {
+  text-align: left;
+  width: 100%;
+  max-width: 1400px;
+  margin-bottom: 3rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.features-title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.features-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+}
+
+.features-section-block {
+  width: 100%;
+  max-width: 1400px;
+  margin-bottom: 4.5rem;
+}
+
+.features-section-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.feature-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+
+.feature-card:hover {
+  background: var(--bg-surface-high);
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+}
+
+.feature-card-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.15rem;
+}
+
+.feature-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--bg-surface-high);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+}
+
+.feature-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.feature-card-desc {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.feature-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* ── CTA Section ── */
+.features-cta {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 4.5rem 2rem;
+  width: 100%;
+  max-width: 1200px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cta-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+.cta-btn {
+  padding: 1.1rem 2.75rem;
+  border-radius: var(--radius-full);
+  font-size: 1.05rem;
+  margin-bottom: 1.25rem;
+}
+
+.cta-note {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .features-title { font-size: 2.1rem; }
+  .cta-title { font-size: 1.75rem; }
+  .features-grid { grid-template-columns: 1fr; }
+}

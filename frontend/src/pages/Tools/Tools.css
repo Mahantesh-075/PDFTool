@@ -1,0 +1,271 @@
+/* ============================================================
+   Tools Page — PDFtool
+   ============================================================ */
+
+.tools-page {
+  padding: calc(var(--navbar-height) + 3rem) 2rem 6rem;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.tools-header {
+  margin-bottom: 2.5rem;
+}
+
+.tools-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.tools-header p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.tools-layout {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.tools-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 0.85rem;
+  position: sticky;
+  top: calc(var(--navbar-height) + 1.5rem);
+}
+
+.tool-nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-align: left;
+  transition: all var(--transition-fast);
+}
+
+.tool-nav-btn:hover {
+  background: var(--bg-surface-high);
+  color: var(--text-primary);
+}
+
+.tool-nav-btn.active {
+  background: var(--bg-surface-high);
+  border-color: var(--primary);
+  color: var(--text-primary);
+}
+
+.tool-nav-icon {
+  display: flex;
+  align-items: center;
+  color: var(--primary);
+}
+
+.tool-nav-label {
+  flex: 1;
+}
+
+.tools-workspace {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.tool-workspace-title-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tool-workspace-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: var(--accent-bg);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tool-workspace-title-row h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.tool-workspace-title-row p {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.tool-options-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  background: var(--bg-surface-low);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.tool-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 190px;
+}
+
+.tool-field--grow {
+  flex: 1;
+}
+
+.tool-field label {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.password-input-wrap {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.password-input-wrap .input {
+  flex: 1;
+}
+
+.password-toggle-btn {
+  padding: 0 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg-surface-high);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.tool-action-bar {
+  display: flex;
+  justify-content: center;
+}
+
+.tool-alert {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+}
+
+.tool-alert--error {
+  background: var(--error-bg);
+  color: var(--error);
+  border: 1px solid var(--error);
+}
+
+.tool-result-card {
+  background: var(--bg-surface-low);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tool-result-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.tool-result-status {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.tool-result-status h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.15rem;
+}
+
+.tool-result-status p {
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.text-success {
+  color: var(--success);
+}
+
+.ocr-preview-box {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-page);
+}
+
+.ocr-preview-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1rem;
+  background: var(--bg-surface-high);
+  border-bottom: 1px solid var(--border);
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.ocr-preview-text {
+  padding: 1rem;
+  max-height: 320px;
+  overflow-y: auto;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  color: var(--text-primary);
+}
+
+@media (max-width: 960px) {
+  .tools-layout {
+    grid-template-columns: 1fr;
+  }
+  .tools-sidebar {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .tool-nav-btn {
+    flex: 1 1 180px;
+  }
+}

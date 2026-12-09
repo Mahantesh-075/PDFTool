@@ -1,0 +1,162 @@
+/* ============================================================
+   PDFtool — Design System Tokens
+   Theme: Monochrome Precision (Dark Default + Light Mode)
+   ============================================================ */
+
+:root {
+  /* ── Color: Backgrounds (Pure Monochrome Dark) ── */
+  --bg-page: #000000;
+  --bg-base: #06080d;
+  --bg-surface-lowest: #050505;
+  --bg-surface-low: #0a0a0a;
+  --bg-surface: #0d0f14;
+  --bg-surface-high: #14171f;
+  --bg-surface-highest: #1e222d;
+  --bg-surface-bright: #2a2f3d;
+  --grid-line: rgba(255, 255, 255, 0.035);
+
+  /* ── Color: Text ── */
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-inverse: #000000;
+
+  /* ── Color: Monochrome CTA Buttons ── */
+  --btn-mono-bg: #ffffff;
+  --btn-mono-fg: #000000;
+  --btn-mono-hover: #e5e7eb;
+
+  /* ── Color: Accent (Electric Blue & Purple) ── */
+  --primary: #3b82f6;
+  --secondary: #8b5cf6;
+  --accent: var(--primary);
+  --accent-dim: rgba(59, 130, 246, 0.25);
+  --accent-bright: #60a5fa;
+  --accent-bg: rgba(59, 130, 246, 0.12);
+  --accent-bg-hover: rgba(59, 130, 246, 0.22);
+
+  /* ── Gradients & Glass ── */
+  --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  --glass-blur: blur(20px);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.09);
+
+  /* ── Color: Borders ── */
+  --border: rgba(255, 255, 255, 0.08);
+  --border-light: rgba(255, 255, 255, 0.16);
+  --border-hover: rgba(255, 255, 255, 0.28);
+  --border-focus: var(--primary);
+  --border-active: var(--text-primary);
+
+  /* ── Color: Status ── */
+  --success: #4ade80;
+  --success-bg: rgba(74, 222, 128, 0.12);
+  --warning: #fbbf24;
+  --warning-bg: rgba(251, 191, 36, 0.12);
+  --error: #ff6b6b;
+  --error-bg: rgba(255, 107, 107, 0.12);
+  --info: #94a3b8;
+
+  /* ── Typography ── */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 2.5rem;
+  --fs-4xl: 3rem;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  --lh-tight: 1.1;
+  --lh-snug: 1.2;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.6;
+
+  --ls-tight: -0.02em;
+  --ls-normal: 0;
+  --ls-wide: 0.05em;
+  --ls-wider: 0.08em;
+
+  /* ── Spacing ── */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* ── Layout ── */
+  --container-max: 1280px;
+  --container-wide: 1440px;
+  --gutter: 24px;
+  --sidebar-width: 280px;
+  --navbar-height: 64px;
+
+  /* ── Borders & Shapes ── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ── Transitions ── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-spring: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Elevation & Glows ── */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.55);
+  --glow-primary: 0 0 20px rgba(59, 130, 246, 0.3);
+  --primary-glow: rgba(59, 130, 246, 0.35);
+  --glow-secondary: 0 0 20px rgba(139, 92, 246, 0.3);
+  --glow-accent: var(--glow-primary);
+}
+
+[data-theme='light'] {
+  --bg-page: #f8fafc;
+  --bg-base: #f1f5f9;
+  --bg-surface-lowest: #ffffff;
+  --bg-surface-low: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-high: #f1f5f9;
+  --bg-surface-highest: #e2e8f0;
+  --bg-surface-bright: #cbd5e1;
+  --grid-line: rgba(15, 23, 42, 0.045);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  --btn-mono-bg: #0f172a;
+  --btn-mono-fg: #ffffff;
+  --btn-mono-hover: #1e293b;
+
+  --glass-border: 1px solid rgba(15, 23, 42, 0.1);
+  --border: rgba(15, 23, 42, 0.1);
+  --border-light: rgba(15, 23, 42, 0.18);
+  --border-hover: rgba(15, 23, 42, 0.3);
+
+  --success: #16a34a;
+  --success-bg: rgba(22, 163, 74, 0.12);
+  --warning: #d97706;
+  --warning-bg: rgba(217, 119, 6, 0.12);
+  --error: #dc2626;
+  --error-bg: rgba(220, 38, 38, 0.12);
+
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 20px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 32px rgba(15, 23, 42, 0.1);
+}

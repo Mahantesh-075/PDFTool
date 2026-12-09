@@ -1,0 +1,208 @@
+/* ============================================================
+   UploadZone — PDFtool
+   ============================================================ */
+
+.dropzone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  padding: 3.5rem 2rem;
+  border: 2px dashed var(--border-light);
+  border-radius: var(--radius-xl);
+  background: var(--bg-surface-low);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  min-height: 240px;
+}
+
+.dropzone:hover {
+  border-color: var(--primary);
+  background: var(--accent-bg);
+  box-shadow: var(--glow-primary);
+}
+
+.dropzone--active {
+  border-color: var(--primary);
+  background: var(--accent-bg-hover);
+  border-style: solid;
+  box-shadow: 0 0 28px var(--primary-glow);
+}
+
+.dropzone--has-file {
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  padding: 1.5rem;
+  cursor: default;
+  min-height: auto;
+}
+
+.dropzone--has-file:hover {
+  border-color: var(--border-light);
+  background: var(--bg-surface);
+  box-shadow: none;
+}
+
+.dropzone__icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  background: var(--accent-bg);
+  color: var(--primary);
+  transition: all var(--transition-base);
+  margin-bottom: 0.25rem;
+}
+
+.dropzone:hover .dropzone__icon {
+  background: var(--primary);
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+.dropzone__title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.dropzone__subtitle {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.dropzone__browse {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* ── File preview card ── */
+.dropzone__files-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.dropzone__file {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  width: 100%;
+  padding: 1rem 1.25rem;
+  background: var(--bg-surface-high);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  transition: border-color var(--transition-fast);
+}
+
+.dropzone__file:hover {
+  border-color: var(--border-light);
+}
+
+.dropzone__file-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-bg);
+  border-radius: var(--radius-md);
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.dropzone__file-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.dropzone__file-name {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dropzone__file-meta {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.dropzone__file-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.dropzone__action-btn,
+.dropzone__file-remove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.dropzone__action-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.dropzone__action-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.dropzone__file-remove:hover {
+  border-color: var(--error);
+  color: #ffffff;
+  background: var(--error);
+}
+
+.dropzone__add-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: 0.9rem;
+  border: 1px dashed var(--border-light);
+  border-radius: var(--radius-lg);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.dropzone__add-more:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--accent-bg);
+}
+
+.dropzone__error {
+  margin-top: 0.75rem;
+  color: var(--error);
+  font-size: var(--fs-sm);
+  text-align: center;
+}

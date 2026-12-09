@@ -1,0 +1,82 @@
+/* ============================================================
+   History Page — PDFtool
+   ============================================================ */
+
+.history-page {
+  padding: calc(var(--navbar-height) + 3rem) 2rem 6rem;
+  min-height: 100vh;
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.history-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.history-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.history-header p {
+  color: var(--text-secondary);
+}
+
+.history-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.history-search {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0 0.85rem;
+  min-width: 280px;
+  flex: 1;
+  max-width: 420px;
+  color: var(--text-muted);
+}
+
+.history-search .input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  padding: 0.65rem 0;
+}
+
+.history-empty-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  color: var(--text-muted);
+}
+
+.history-empty-card h3 {
+  color: var(--text-primary);
+}
+
+.history-row-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
